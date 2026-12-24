@@ -1,0 +1,7 @@
+gradio==6.34.0
+groq==1.7.0
+faiss-cpu==1.16.1
+fastembed==0.10.0
+numpy==2.5.5
+pillow==13.0.0
+pypdfium2==5.16.0
